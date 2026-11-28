@@ -1,0 +1,26 @@
+[gd_project]
+config_version=5
+
+[application]
+config/name="Vida Urbana"
+run/main_scene="res://scenes/main.tscn"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[input]
+move_forward={"deadzone":0.5,"events":[{"physical_keycode":87,"type":"InputEventKey"}]}
+move_back={"deadzone":0.5,"events":[{"physical_keycode":83,"type":"InputEventKey"}]}
+move_left={"deadzone":0.5,"events":[{"physical_keycode":65,"type":"InputEventKey"}]}
+move_right={"deadzone":0.5,"events":[{"physical_keycode":68,"type":"InputEventKey"}]}
+sprint={"deadzone":0.5,"events":[{"physical_keycode":4194325,"type":"InputEventKey"}]}
+voice={"deadzone":0.5,"events":[{"physical_keycode":86,"type":"InputEventKey"}]}
+
+[autoload]
+NetworkManager="*res://scripts/network_manager.gd"
+VoiceManager="*res://scripts/voice_manager.gd"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
